@@ -1,0 +1,77 @@
+{
+  "add": {
+    "인물": [
+      "a portrait of a person",
+      "friends taking pictures together",
+      "a family gathering",
+      "a birthday celebration with people",
+      "a person posing for a travel photo",
+      "a photo booth picture"
+    ],
+    "업무·개발": [
+      "computer screen displaying programming code",
+      "software development interface",
+      "office work on a computer",
+      "conference presentation slides",
+      "professional seminar or lecture",
+      "spreadsheet or business software"
+    ],
+    "취미·게임": [
+      "a photo of video game gameplay",
+      "a Nintendo Switch game displayed on a screen",
+      "a handheld video game console",
+      "a video game character on a television screen",
+      "a video game level or game menu"
+    ],
+    "패션·쇼핑": [
+      "clothing hanging on a store rack",
+      "a product photo of shoes",
+      "a handbag displayed for sale",
+      "a close-up of clothing fabric",
+      "a close-up of fashion jewelry",
+      "clothing displayed on a mannequin"
+    ],
+    "문화생활": [
+      "immersive digital art exhibition",
+      "art museum installation",
+      "music festival",
+      "concert stage",
+      "amusement park attraction"
+    ],
+    "자동차·교통": [
+      "car dashboard and navigation screen",
+      "car interior",
+      "parking garage",
+      "view of traffic through a car windshield"
+    ],
+    "집·인테리어": [
+      "a photo of an empty studio apartment",
+      "a residential room with a window",
+      "a photo of a bedroom with a bed",
+      "a small apartment with a kitchen",
+      "an empty residential property for rent",
+      "a loft apartment interior",
+      "a photo of a bathroom inside an apartment"
+    ],
+    "물건·공간": [
+      "a close-up photo of a small everyday object",
+      "household supplies",
+      "a cardboard package",
+      "a personal belonging",
+      "miscellaneous physical objects"
+    ],
+    "미분류": [
+      "a severely blurry accidental photo",
+      "an abstract unrecognizable texture",
+      "a completely dark photo",
+      "an overexposed accidental photograph"
+    ],
+    "영상·콘텐츠": [
+      "a movie projected on a wall",
+      "a television entertainment program",
+      "a video playing on a projector screen",
+      "a streaming video application"
+    ]
+  },
+  "remove": []
+}
